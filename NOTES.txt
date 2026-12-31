@@ -1,0 +1,4 @@
+AUREN starter package
+
+This is a development scaffold, not a finished store-ready app.
+Start with README.md and docs/PRODUCT_SPEC.md.
