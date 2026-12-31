@@ -32,4 +32,4 @@ No incluye sincronización entre dispositivos, autenticación, recordatorios hor
 
 ## Validación
 
-Con Flutter 3.24.5, `flutter analyze` y `flutter test` pasan. No se generó el APK: este entorno no puede descargar el plugin Android Gradle desde Google Maven. La compilación iOS debe ejecutarse en macOS con Xcode y CocoaPods.
+`flutter analyze`, `flutter test` y la compilación del APK Android pasan en GitHub Actions. El APK de esta entrega está firmado con la clave de desarrollo; antes de publicarlo en una tienda, configura una clave de release propia. La compilación iOS debe ejecutarse en macOS con Xcode y CocoaPods.
