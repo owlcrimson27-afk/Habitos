@@ -12,22 +12,16 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-24.04
+    container:
+      image: ghcr.io/cirruslabs/flutter:3.24.5
     steps:
       - name: Check out source
         uses: actions/checkout@v4
 
-      - name: Set up Java
-        uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: '17'
-
-      - name: Set up Flutter
-        uses: subosito/flutter-action@v2
-        with:
-          flutter-version: '3.24.5'
-          channel: stable
-          cache: true
+      - name: Set up Java certificates
+        run: |
+          apt-get update -qq
+          apt-get install -y -qq ca-certificates-java
 
       - name: Install Flutter dependencies
         run: flutter pub get
